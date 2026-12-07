@@ -5,6 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: './', // GitHub Pages / Vercel দুই জায়গাতেই চলবে
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
